@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>es</string>
+    <key>CFBundleExecutable</key>
+    <string>Conectado</string>
+    <key>CFBundleIdentifier</key>
+    <string>local.conectado.app</string>
+    <key>CFBundleName</key>
+    <string>Conectado</string>
+    <key>CFBundleDisplayName</key>
+    <string>Conectado</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSLocationUsageDescription</key>
+    <string>macOS solo deja ver el nombre de la red Wi‑Fi a las apps con permiso de Ubicación. Conectado lo usa para enseñarte a qué red estás conectado al desbloquear el Mac.</string>
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>macOS solo deja ver el nombre de la red Wi‑Fi a las apps con permiso de Ubicación. Conectado lo usa para enseñarte a qué red estás conectado al desbloquear el Mac.</string>
+    <key>NSCameraUsageDescription</key>
+    <string>Conectado muestra una vista previa en directo cuando una app usa una cámara externa (por ejemplo, el iPhone como cámara de Continuidad).</string>
+    <key>NSFocusStatusUsageDescription</key>
+    <string>Conectado comprueba si tienes activado No molestar para mostrar los avisos de forma discreta y sin sonido.</string>
+    <key>NSBluetoothAlwaysUsageDescription</key>
+    <string>Conectado usa Bluetooth para mostrar una animación cuando conectas auriculares, teclados, ratones y otros accesorios.</string>
+</dict>
+</plist>
